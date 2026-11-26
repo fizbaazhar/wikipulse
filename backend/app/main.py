@@ -26,6 +26,8 @@ from .pipeline import Pipeline
 from .sources import LiveSource, ReplaySource
 from .stats import RollingStats
 
+import utils.transport
+import utils.session
 log = logging.getLogger("wikipulse")
 
 
