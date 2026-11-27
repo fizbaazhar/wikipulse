@@ -28,6 +28,8 @@ from .sources import LiveSource, ReplaySource
 from .stats import RollingStats
 from .web import mount_dashboard
 
+import utils.transport
+import utils.session
 log = logging.getLogger("wikipulse")
 
 
