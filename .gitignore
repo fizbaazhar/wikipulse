@@ -9,10 +9,13 @@ node_modules/
 dist/
 
 # Env / secrets (never commit the LLM API key)
+.env
+.env.*
 !.env.example
 
 # OS / editor
 .DS_Store
+.vscode/
 .idea/
 
 # The assessment brief is the client's document, not part of the project
@@ -33,4 +36,3 @@ cypress/downloads/
 e2e-selenium/bin/
 e2e-selenium/obj/
 e2e-selenium/TestResults/
-config.bat
